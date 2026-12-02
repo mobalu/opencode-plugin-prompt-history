@@ -1,0 +1,6 @@
+{
+  "name": "opencode-prompt-history",
+  "version": "1.0.0",
+  "main": "tui.tsx",
+  "files": ["tui.tsx"]
+}
